@@ -1,0 +1,5 @@
+# build output
+*.dll
+*.exe
+*.def
+*.log
